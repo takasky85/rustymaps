@@ -22,6 +22,18 @@ const SIGMA_M: f64 = 20.0;
 /// A run of this many fixes (or fewer) with no street in reach, between two fixes that were put on
 /// streets, is a glitch and is dropped; a longer run is a real walk across a park or plaza.
 const STRAY_RUN: usize = 2;
+/// Two neighbouring fixes are only joined by a walk along the streets if that walk is no longer
+/// than this many times the straight line between them, plus a little slack. Otherwise the walker
+/// cut through somewhere there is no street (a plaza, a station) and the line is left straight.
+const DETOUR_MAX: f64 = 1.7;
+const DETOUR_SLACK_M: f64 = 25.0;
+/// Fixes further apart in time than this (the phone lost the sky) are never joined along streets.
+const MAX_GAP_S: f64 = 45.0;
+
+/// The longest walk along the streets accepted between two fixes `line` metres apart.
+fn reach(line: f64) -> f64 {
+    line * DETOUR_MAX + DETOUR_SLACK_M
+}
 /// How much a mismatch between walked and straight-line distance costs (metres per unit).
 const BETA_M: f64 = 8.0;
 /// Candidates kept per fix.
@@ -320,8 +332,9 @@ pub fn snap_ranked(points: &[V3], times: &[f64], roads: &[Vec<V3>], ranks: &[u8]
         let mut any_link = false;
         if let Some(l) = last {
             let line = dist(xy[l], xy[i]);
-            let limit = (line * 3.0 + 40.0).max(80.0);
-            for (a, ca) in cands[l].iter().enumerate() {
+            let limit = reach(line);
+            let gap = timed && times[i] - times[l] > MAX_GAP_S;
+            for (a, ca) in cands[l].iter().enumerate().filter(|_| !gap) {
                 let spread = net.spread(ca, limit);
                 for (b, cb) in cands[i].iter().enumerate() {
                     if let Some((walk, _)) = net.route(ca, &spread, cb) {
@@ -428,8 +441,9 @@ pub fn snap_ranked(points: &[V3], times: &[f64], roads: &[Vec<V3>], ranks: &[u8]
             if let Some(pk) = chosen[p] {
                 let ca = cands[p][pk];
                 let line = dist(xy[p], xy[i]);
-                let spread = net.spread(&ca, (line * 3.0 + 40.0).max(80.0));
-                if let Some((walk, path)) = net.route(&ca, &spread, &here) {
+                let spread = net.spread(&ca, reach(line));
+                let gap = timed && times[i] - times[p] > MAX_GAP_S;
+                if let Some((walk, path)) = net.route(&ca, &spread, &here).filter(|_| !gap) {
                     let mut at = 0.0;
                     let mut prev_xy = ca.at;
                     for node in path {
@@ -715,5 +729,32 @@ mod tests {
             let near = s.pts.iter().map(|p| metres(*p, at(c.0, c.1))).fold(f64::INFINITY, f64::min);
             assert!(near < 3.0, "corner {c:?} missed by {near} m");
         }
+    }
+
+    /// A U of streets: down the left side, along the bottom, up the right side (100 m wide).
+    fn u_streets() -> Vec<Vec<V3>> {
+        vec![vec![at(0.0, 100.0), at(0.0, 0.0), at(100.0, 0.0), at(100.0, 100.0)]]
+    }
+
+    #[test]
+    fn a_walk_that_cuts_across_instead_of_going_round_the_streets_is_left_straight() {
+        // up the left arm, then straight across (a plaza or a station) to the right arm
+        let mut pts: Vec<V3> = (0..4).map(|i| at(2.0, 70.0 + i as f64 * 8.0)).collect();
+        pts.extend((0..4).map(|i| at(98.0, 94.0 - i as f64 * 8.0)));
+        let s = snap(&pts, &[], &u_streets());
+        let down_at_the_bottom = s.pts.iter().map(|p| metres(*p, at(0.0, 0.0)).min(metres(*p, at(100.0, 0.0)))).fold(f64::INFINITY, f64::min);
+        assert!(down_at_the_bottom > 30.0, "went {down_at_the_bottom} m from the bottom corners: not round the U");
+    }
+
+    #[test]
+    fn a_long_gap_in_time_is_not_joined_along_the_streets() {
+        // an L: east along the bottom street, then north; one fix each side of the corner
+        let roads = vec![vec![at(0.0, 0.0), at(100.0, 0.0), at(100.0, 100.0)]];
+        let pts = vec![at(70.0, 2.0), at(80.0, 2.0), at(98.0, 25.0), at(98.0, 35.0)];
+        let quick = snap(&pts, &[0.0, 5.0, 15.0, 20.0], &roads);
+        let slow = snap(&pts, &[0.0, 5.0, 125.0, 130.0], &roads);
+        let corner = |s: &Snapped| s.pts.iter().map(|p| metres(*p, at(100.0, 0.0))).fold(f64::INFINITY, f64::min);
+        assert!(corner(&quick) < 2.0, "joined round the corner");
+        assert!(corner(&slow) > 10.0, "a two minute gap leaves the line straight");
     }
 }
