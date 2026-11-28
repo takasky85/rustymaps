@@ -34,6 +34,19 @@ const GATE_MAX_REJECTS: usize = 6;
 /// nothing to back it up: indoors the phone often reports one wild position when it wakes up.
 const END_GAP_S: f64 = 30.0;
 const END_JUMP_M: f64 = 25.0;
+/// ...and "long" is at least this many times the usual time between fixes, so a slow logging
+/// interval (a fix a minute) does not make every last fix look suspicious.
+const GAP_INTERVALS: f64 = 4.0;
+
+/// The usual time between fixes (median), in seconds; 0 when there are fewer than two.
+pub fn typical_interval(times: &[f64]) -> f64 {
+    let mut d: Vec<f64> = times.windows(2).map(|w| (w[1] - w[0]).max(0.0)).collect();
+    if d.is_empty() {
+        return 0.0;
+    }
+    d.sort_by(|a, b| a.partial_cmp(b).unwrap_or(std::cmp::Ordering::Equal));
+    d[d.len() / 2]
+}
 
 /// Straight-line distance between two points on the globe, in metres (accurate for tiny steps).
 pub fn dist_m(a: V3, b: V3) -> f64 {
@@ -74,7 +87,7 @@ fn speed_gate(pts: &[V3], times: &[f64]) -> Vec<usize> {
     }
     if keep.len() >= 4 {
         let (last, before) = (keep[keep.len() - 1], keep[keep.len() - 2]);
-        if times[last] - times[before] > END_GAP_S && dist_m(pts[last], pts[before]) > END_JUMP_M {
+        if times[last] - times[before] > END_GAP_S.max(GAP_INTERVALS * typical_interval(times)) && dist_m(pts[last], pts[before]) > END_JUMP_M {
             keep.pop();
         }
     }
@@ -310,5 +323,14 @@ mod tests {
             times.push(167.0 + k as f64 * 5.0);
         }
         assert_eq!(speed_gate(&pts, &times).len(), 16);
+    }
+
+    #[test]
+    fn a_last_fix_a_minute_after_the_one_before_is_normal_when_that_is_the_rhythm() {
+        // a fix a minute while walking 80 m a minute
+        let pts: Vec<V3> = (0..10).map(|i| at(0.0, i as f64 * 80.0)).collect();
+        let times: Vec<f64> = (0..10).map(|i| i as f64 * 60.0).collect();
+        assert_eq!(speed_gate(&pts, &times).len(), 10);
+        assert!((typical_interval(&times) - 60.0).abs() < 1e-9);
     }
 }

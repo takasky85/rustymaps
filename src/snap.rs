@@ -29,6 +29,8 @@ const DETOUR_MAX: f64 = 1.7;
 const DETOUR_SLACK_M: f64 = 25.0;
 /// Fixes further apart in time than this (the phone lost the sky) are never joined along streets.
 const MAX_GAP_S: f64 = 45.0;
+/// ...or this many times the usual time between fixes, if that is longer (a slow logging interval).
+const GAP_INTERVALS: f64 = 4.0;
 
 /// The longest walk along the streets accepted between two fixes `line` metres apart.
 fn reach(line: f64) -> f64 {
@@ -293,6 +295,7 @@ pub fn snap_ranked(points: &[V3], times: &[f64], roads: &[Vec<V3>], ranks: &[u8]
         return unchanged();
     }
     let timed = times.len() == n;
+    let max_gap = MAX_GAP_S.max(GAP_INTERVALS * crate::clean::typical_interval(times));
     let plane = Plane::new(points[n / 2]);
     let (mut lines, mut kept): (Vec<Vec<[f64; 2]>>, Vec<u8>) = (Vec::new(), Vec::new());
     for (i, l) in roads.iter().enumerate() {
@@ -333,7 +336,7 @@ pub fn snap_ranked(points: &[V3], times: &[f64], roads: &[Vec<V3>], ranks: &[u8]
         if let Some(l) = last {
             let line = dist(xy[l], xy[i]);
             let limit = reach(line);
-            let gap = timed && times[i] - times[l] > MAX_GAP_S;
+            let gap = timed && times[i] - times[l] > max_gap;
             for (a, ca) in cands[l].iter().enumerate().filter(|_| !gap) {
                 let spread = net.spread(ca, limit);
                 for (b, cb) in cands[i].iter().enumerate() {
@@ -442,7 +445,7 @@ pub fn snap_ranked(points: &[V3], times: &[f64], roads: &[Vec<V3>], ranks: &[u8]
                 let ca = cands[p][pk];
                 let line = dist(xy[p], xy[i]);
                 let spread = net.spread(&ca, reach(line));
-                let gap = timed && times[i] - times[p] > MAX_GAP_S;
+                let gap = timed && times[i] - times[p] > max_gap;
                 if let Some((walk, path)) = net.route(&ca, &spread, &here).filter(|_| !gap) {
                     let mut at = 0.0;
                     let mut prev_xy = ca.at;
@@ -756,5 +759,15 @@ mod tests {
         let corner = |s: &Snapped| s.pts.iter().map(|p| metres(*p, at(100.0, 0.0))).fold(f64::INFINITY, f64::min);
         assert!(corner(&quick) < 2.0, "joined round the corner");
         assert!(corner(&slow) > 10.0, "a two minute gap leaves the line straight");
+    }
+
+    #[test]
+    fn a_walk_logged_once_a_minute_is_still_joined_along_the_streets() {
+        // the L again, but a fix every 60 s: that is the normal rhythm here, not a gap
+        let roads = vec![vec![at(0.0, 0.0), at(100.0, 0.0), at(100.0, 100.0)]];
+        let pts = vec![at(10.0, 2.0), at(60.0, 2.0), at(98.0, 25.0), at(98.0, 70.0)];
+        let s = snap(&pts, &[0.0, 60.0, 120.0, 180.0], &roads);
+        let corner = s.pts.iter().map(|p| metres(*p, at(100.0, 0.0))).fold(f64::INFINITY, f64::min);
+        assert!(corner < 2.0, "joined round the corner, {corner} m from it");
     }
 }
