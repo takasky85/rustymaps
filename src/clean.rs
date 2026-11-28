@@ -30,6 +30,10 @@ const GATE_SLACK_M: f64 = 12.0;
 const GATE_WINDOW: usize = 20;
 /// After this many rejections in a row the next fix is believed (the walker really did move).
 const GATE_MAX_REJECTS: usize = 6;
+/// A last fix that arrives after a silence this long (seconds) and far from the one before it has
+/// nothing to back it up: indoors the phone often reports one wild position when it wakes up.
+const END_GAP_S: f64 = 30.0;
+const END_JUMP_M: f64 = 25.0;
 
 /// Straight-line distance between two points on the globe, in metres (accurate for tiny steps).
 pub fn dist_m(a: V3, b: V3) -> f64 {
@@ -66,6 +70,12 @@ fn speed_gate(pts: &[V3], times: &[f64]) -> Vec<usize> {
             rejects = 0;
         } else {
             rejects += 1;
+        }
+    }
+    if keep.len() >= 4 {
+        let (last, before) = (keep[keep.len() - 1], keep[keep.len() - 2]);
+        if times[last] - times[before] > END_GAP_S && dist_m(pts[last], pts[before]) > END_JUMP_M {
+            keep.pop();
         }
     }
     if keep.len() < 3 {
@@ -284,5 +294,21 @@ mod tests {
         let (c, _) = clean(&pts, &secs);
         let far = c.iter().map(|p| dist_m(*p, at(-785.0, -1185.0))).fold(0.0, f64::max);
         assert!(far < 50.0, "{far} m from where the walker was");
+    }
+
+    #[test]
+    fn a_wild_last_fix_after_a_long_silence_is_dropped_but_a_confirmed_one_is_not() {
+        // a walk that ends at the door of a building; two minutes later the phone reports one spot 80 m off
+        let mut pts: Vec<V3> = (0..12).map(|i| at(0.0, i as f64 * 7.0)).collect();
+        let mut times: Vec<f64> = (0..12).map(|i| i as f64 * 5.0).collect();
+        pts.push(at(-45.0, 77.0 + 66.0));
+        times.push(55.0 + 112.0);
+        assert_eq!(speed_gate(&pts, &times).len(), 12, "the lone fix after the gap is dropped");
+        // the same, but the phone then keeps reporting from the new place: it is believed
+        for k in 1..4 {
+            pts.push(at(-45.0, 143.0 + k as f64 * 6.0));
+            times.push(167.0 + k as f64 * 5.0);
+        }
+        assert_eq!(speed_gate(&pts, &times).len(), 16);
     }
 }
