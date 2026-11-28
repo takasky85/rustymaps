@@ -2,6 +2,8 @@
 //! Phones between tall buildings jump around: a fix lands 30 m off, the next is back on the
 //! street. Two simple steps take most of that out:
 //!
+//! 0. With times: a fix that would need an impossible speed to reach (a phone standing still that
+//!    drifts 150 m off and snaps back) is dropped.
 //! 1. A point that sticks out sideways and comes straight back (a spike) is dropped.
 //! 2. What is left is averaged with the few points on each side of it.
 //!
@@ -19,12 +21,57 @@ const SMOOTH_STEPS: usize = 3;
 /// fixes (driving) do not get their corners cut.
 const SMOOTH_MAX_M: f64 = 40.0;
 const PASSES: usize = 2;
+/// A fix further from the last good one than this speed allows (plus a little slack for ordinary
+/// error) is rejected. The speed is two and a half times the local typical speed, but at least this (m/s).
+const GATE_FLOOR_MS: f64 = 4.0;
+const GATE_MULT: f64 = 2.5;
+const GATE_SLACK_M: f64 = 12.0;
+/// Steps either side that the typical speed is taken over.
+const GATE_WINDOW: usize = 20;
+/// After this many rejections in a row the next fix is believed (the walker really did move).
+const GATE_MAX_REJECTS: usize = 6;
 
 /// Straight-line distance between two points on the globe, in metres (accurate for tiny steps).
 pub fn dist_m(a: V3, b: V3) -> f64 {
     let d = sub(a, b);
     let chord = (d[0] * d[0] + d[1] * d[1] + d[2] * d[2]).sqrt();
     2.0 * (chord * 0.5).clamp(0.0, 1.0).asin() * EARTH_M
+}
+
+/// Indices of the fixes that are physically believable, judged from the times (see `GATE_*`).
+fn speed_gate(pts: &[V3], times: &[f64]) -> Vec<usize> {
+    let n = pts.len();
+    let all: Vec<usize> = (0..n).collect();
+    if n < 5 || times.len() != n {
+        return all;
+    }
+    let speeds: Vec<f64> = (0..n - 1).map(|i| dist_m(pts[i], pts[i + 1]) / (times[i + 1] - times[i]).max(1.0)).collect();
+    let vmax = |i: usize| {
+        let lo = i.saturating_sub(GATE_WINDOW);
+        let hi = (i + GATE_WINDOW).min(speeds.len());
+        let mut w: Vec<f64> = speeds[lo..hi.max(lo)].to_vec();
+        if w.is_empty() {
+            return GATE_FLOOR_MS;
+        }
+        w.sort_by(|a, b| a.partial_cmp(b).unwrap_or(std::cmp::Ordering::Equal));
+        (GATE_MULT * w[w.len() / 2]).max(GATE_FLOOR_MS)
+    };
+    let mut keep = vec![0];
+    let (mut anchor, mut rejects) = (0, 0);
+    for i in 1..n {
+        let dt = (times[i] - times[anchor]).max(1.0);
+        if dist_m(pts[anchor], pts[i]) <= vmax(i) * dt + GATE_SLACK_M || rejects >= GATE_MAX_REJECTS {
+            keep.push(i);
+            anchor = i;
+            rejects = 0;
+        } else {
+            rejects += 1;
+        }
+    }
+    if keep.len() < 3 {
+        return all;
+    }
+    keep
 }
 
 /// Drops the points that jump out and straight back; returns the indices of the kept points.
@@ -93,9 +140,12 @@ pub fn clean(pts: &[V3], times: &[f64]) -> (Vec<V3>, Vec<f64>) {
     if pts.len() < 3 {
         return (pts.to_vec(), times.to_vec());
     }
-    let keep = despike(pts);
-    let kept: Vec<V3> = keep.iter().map(|&i| pts[i]).collect();
-    let kept_t: Vec<f64> = if times.len() == pts.len() { keep.iter().map(|&i| times[i]).collect() } else { Vec::new() };
+    let timed = times.len() == pts.len();
+    let believable = speed_gate(pts, times);
+    let pts_g: Vec<V3> = believable.iter().map(|&i| pts[i]).collect();
+    let keep = despike(&pts_g);
+    let kept: Vec<V3> = keep.iter().map(|&i| pts_g[i]).collect();
+    let kept_t: Vec<f64> = if timed { keep.iter().map(|&i| times[believable[i]]).collect() } else { Vec::new() };
     let mut out = kept;
     for _ in 0..PASSES {
         out = smooth(&out);
@@ -175,5 +225,64 @@ mod tests {
         let (c, t) = clean(&[at(0.0, 0.0), at(1.0, 1.0)], &[1.0, 2.0]);
         assert_eq!((c.len(), t), (2, vec![1.0, 2.0]));
         assert!(clean(&[], &[]).0.is_empty());
+    }
+
+    #[test]
+    fn a_phone_standing_still_that_drifts_away_and_snaps_back_is_cleaned() {
+        // 5 s fixes: standing still, then six fixes drifting 150 m north, then back
+        let mut pts: Vec<V3> = (0..10).map(|i| at(0.0 + (i % 2) as f64, 0.0)).collect();
+        for k in 1..=4 {
+            pts.push(at(0.0, k as f64 * 40.0));
+        }
+        pts.extend((0..10).map(|i| at(1.0 + (i % 2) as f64, 0.0)));
+        let times: Vec<f64> = (0..pts.len()).map(|i| i as f64 * 5.0).collect();
+        let (c, t) = clean(&pts, &times);
+        assert_eq!(c.len(), t.len());
+        let far = c.iter().map(|p| dist_m(*p, at(0.0, 0.0))).fold(0.0, f64::max);
+        assert!(far < 15.0, "{far} m: the excursion is gone");
+    }
+
+    #[test]
+    fn a_fast_vehicle_is_not_gated() {
+        // 15 m/s, a fix every 5 s, for two minutes
+        let pts: Vec<V3> = (0..25).map(|i| at(i as f64 * 75.0, 0.0)).collect();
+        let times: Vec<f64> = (0..25).map(|i| i as f64 * 5.0).collect();
+        assert_eq!(speed_gate(&pts, &times).len(), 25);
+    }
+
+    #[test]
+    fn a_real_jump_after_a_long_gap_is_believed() {
+        // a 5 minute gap (phone in a bag), then 400 m further: nobody is rejected
+        let mut pts: Vec<V3> = (0..10).map(|i| at(i as f64 * 5.0, 0.0)).collect();
+        pts.extend((0..10).map(|i| at(450.0 + i as f64 * 5.0, 0.0)));
+        let times: Vec<f64> = (0..20).map(|i| if i < 10 { i as f64 * 5.0 } else { 350.0 + (i - 10) as f64 * 5.0 }).collect();
+        assert_eq!(speed_gate(&pts, &times).len(), 20);
+    }
+
+    #[test]
+    fn without_times_nothing_is_gated() {
+        let pts: Vec<V3> = (0..8).map(|i| at(i as f64 * 500.0, 0.0)).collect();
+        assert_eq!(speed_gate(&pts, &[]).len(), 8);
+    }
+
+    /// 22 real fixes (5 s apart) of a walker standing still at a spot in San Francisco: from 14:06:59
+    /// the phone drifted 150 m north in 35 s and came back (positions in metres from a nearby spot).
+    #[test]
+    fn the_real_drift_and_bounce_is_removed() {
+        let xy = [
+            (-781.0, -1180.0), (-781.0, -1182.0), (-781.0, -1183.0), (-781.0, -1184.0), (-777.0, -1172.0), (-773.0, -1170.0), (-797.0, -1185.0), (-786.0, -1186.0), (-787.0, -1187.0), (-785.0, -1187.0),
+            (-781.0, -1177.0), (-796.0, -1146.0), (-822.0, -1092.0), (-841.0, -1029.0), (-776.0, -1186.0), (-761.0, -1201.0), (-761.0, -1209.0), (-763.0, -1213.0), (-766.0, -1219.0), (-773.0, -1223.0),
+            (-778.0, -1226.0), (-783.0, -1230.0),
+        ];
+        let secs = [0.0, 5.0, 10.0, 15.0, 23.0, 28.0, 33.0, 38.0, 43.0, 48.0, 53.0, 58.0, 63.0, 75.0, 83.0, 88.0, 93.0, 98.0, 103.0, 108.0, 113.0, 118.0];
+        let pts: Vec<V3> = xy.iter().map(|&(x, y)| at(x, y)).collect();
+        let kept = speed_gate(&pts, &secs);
+        for bad in [11usize, 12, 13] {
+            assert!(!kept.contains(&bad), "fix {bad} should be rejected");
+        }
+        assert!(kept.contains(&14), "the fix that is back on the walk is kept");
+        let (c, _) = clean(&pts, &secs);
+        let far = c.iter().map(|p| dist_m(*p, at(-785.0, -1185.0))).fold(0.0, f64::max);
+        assert!(far < 50.0, "{far} m from where the walker was");
     }
 }
