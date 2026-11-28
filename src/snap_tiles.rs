@@ -21,6 +21,23 @@ pub struct SnappedTrack {
 
 /// Most tiles looked at for one track; a track bigger than this is a journey, not a walk.
 const MAX_TILES: usize = 100;
+/// Above this typical speed (m/s, about 160 km/h) nobody is driving: a train or a plane, which no
+/// street can explain, so the stretch is not snapped.
+const MAX_SNAP_SPEED_MS: f64 = 45.0;
+
+/// True when the stretch's typical speed (median over its steps) is too high for a street.
+fn too_fast_for_streets(pts: &[V3], times: &[f64]) -> bool {
+    if times.len() != pts.len() || pts.len() < 3 {
+        return false;
+    }
+    let mut v: Vec<f64> = (0..pts.len() - 1).filter(|&i| times[i + 1] > times[i]).map(|i| crate::clean::dist_m(pts[i], pts[i + 1]) / (times[i + 1] - times[i])).collect();
+    if v.is_empty() {
+        return false;
+    }
+    v.sort_by(|a, b| a.partial_cmp(b).unwrap_or(std::cmp::Ordering::Equal));
+    v[v.len() / 2] > MAX_SNAP_SPEED_MS
+}
+
 /// Road classes a person can be on (everything except rails and ferries).
 fn is_street(class: &str) -> bool {
     !matches!(class, "rail" | "transit" | "ferry" | "aerialway" | "")
@@ -125,7 +142,7 @@ pub fn snap_track(clean_segs: &[Vec<V3>], clean_times: &[Vec<f64>], span: Option
     let (mut matched, mut total) = (0, 0);
     for (i, s) in clean_segs.iter().enumerate() {
         let t: &[f64] = clean_times.get(i).map_or(&[], |t| &t[..]);
-        let r = snap::snap_ranked(s, t, &roads, &ranks, prefer);
+        let r = if too_fast_for_streets(s, t) { snap::snap_ranked(s, t, &[], &[], prefer) } else { snap::snap_ranked(s, t, &roads, &ranks, prefer) };
         matched += r.matched;
         total += r.total;
         segs.push(r.pts);
@@ -166,6 +183,19 @@ mod tests {
         // (the middle of the street, so rounding at the tile's edge cannot matter)
         let (tx, ty) = tile_xy((lon0 + lon1) * 0.5, (lat0 + lat1) * 0.5);
         assert!((tx.floor() as u32, ty.floor() as u32) == (id.x, id.y), "{tx} {ty}");
+    }
+
+    #[test]
+    fn a_plane_is_too_fast_for_streets_and_a_walk_or_a_car_is_not() {
+        let mk = |mps: f64| -> (Vec<V3>, Vec<f64>) {
+            let deg_per_step = mps * 5.0 / 111_195.0;
+            ((0..20).map(|i| lonlat_to_vec((i as f64 * deg_per_step).to_radians(), 0.0)).collect(), (0..20).map(|i| i as f64 * 5.0).collect())
+        };
+        for (mps, fast) in [(1.4, false), (15.0, false), (80.0, true), (250.0, true)] {
+            let (p, t) = mk(mps);
+            assert_eq!(too_fast_for_streets(&p, &t), fast, "{mps} m/s");
+        }
+        assert!(!too_fast_for_streets(&mk(250.0).0, &[]), "no times: not judged");
     }
 
     #[test]
