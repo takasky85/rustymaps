@@ -1,196 +1,254 @@
-amsterdam: attempt 1
-amsterdam: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: network error: timeout: global | overpass.kumi.systems: HTTP 502 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.30.7</center> </body> </html>
-amsterdam: attempt 2
-amsterdam: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: HTTP 504 <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: network error: timeout: global
-amsterdam: attempt 3
-amsterdam: ok, 5 lines, 39 stations, 6538 points, 0 MB downloaded
-    Metro 54                     badge 54  #fcfb05  2 paths
-    Metro 53                     badge 53  #ff0000  2 paths
-    Metro 50                     badge 50  #29ab4d  2 paths
-    Metro 51                     badge 51  #f69931  2 paths
-    Metro 52                     badge 52  #00adef  2 paths
-amsterdam: saved 54 KB
-brussels: attempt 1
-brussels: ok, 4 lines, 61 stations, 2994 points, 0 MB downloaded
-    1                            badge 1   #b5378c  2 paths
-    5                            badge 5   #f6a90b  2 paths
-    2                            badge 2   #ed6c23  2 paths
-    6                            badge 6   #0066a3  2 paths
-brussels: saved 27 KB
-copenhagen: attempt 1
-copenhagen: answer contained no lines
-copenhagen: attempt 2
-copenhagen: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: network error: timeout: global | overpass.kumi.systems: network error: timeout: global
-copenhagen: attempt 3
-copenhagen: answer contained no lines
-copenhagen: gave up for tonight
-stockholm: attempt 1
-stockholm: ok, 5 lines, 134 stations, 7008 points, 0 MB downloaded
-    Lidingöbanan 21              badge 21  #b56631  6 paths
-    Tvärbanan 30                 badge 30  #d77d00  6 paths
-    Tunnelbana 10                badge 10  #1e64c8  6 paths
-    Tunnelbana 13                badge 13  #dc2828  6 paths
-    Tunnelbana 17                badge 17  #28a046  6 paths
-stockholm: saved 61 KB
-oslo: attempt 1
-oslo: ok, 11 lines, 106 stations, 17862 points, 1 MB downloaded
-    4                            badge 4   #004a98  2 paths
-    1                            badge 1   #0073db  2 paths
-    2                            badge 2   #ec700c  2 paths
-    3                            badge 3   #a85fa5  5 paths
-    5                            badge 5   #32aa35  4 paths
-    Fornebubanen                 badge     #dc4a1e  2 paths
-    Holmenkollbanen              badge     #1edca9  2 paths
-    Furusetbanen                 badge     #d81edc  2 paths
-    T-baneringen                 badge     #dccc1e  2 paths
-    Fellesstrekningen i øst      badge     #731edc  2 paths
-    Fellestunnelen               badge     #dc1e99  3 paths
-oslo: saved 148 KB
-helsinki: attempt 1
-helsinki: ok, 1 lines, 30 stations, 1524 points, 0 MB downloaded
-    M1 Kivenlahti–Vuosaari       badge M1  #ff6319  4 paths
-helsinki: saved 13 KB
-milan: attempt 1
-milan: ok, 5 lines, 125 stations, 4439 points, 0 MB downloaded
-    M1                           badge M1  #ee333e  4 paths
-    M2                           badge M2  #5d9842  6 paths
-    M3                           badge M3  #febf2e  2 paths
-    M5                           badge M5  #9d91c5  2 paths
-    M4                           badge M4  #224981  2 paths
-milan: saved 40 KB
-rome: attempt 1
-rome: ok, 6 lines, 87 stations, 4428 points, 0 MB downloaded
-    Metro B (Laurentina)         badge B   #3783c6  4 paths
-    Metro A (Anagnina)           badge A   #f68b1f  2 paths
-    Metromare (Cristoforo Colombo) badge     #7eb9e6  2 paths
-    C                            badge C   #008751  2 paths
-    Metro D                      badge     #ffbf00  4 paths
-    Line C construction          badge     #1ec5dc  1 paths
-rome: saved 39 KB
-barcelona: attempt 1
-barcelona: ok, 12 lines, 161 stations, 6362 points, 0 MB downloaded
-    L3                           badge L3  #43b02a  2 paths
-    L4                           badge L4  #f2a900  2 paths
-    L2                           badge L2  #93328e  2 paths
-    L1                           badge L1  #c8102e  2 paths
-    L8                           badge L8  #e274aa  2 paths
-    L5                           badge L5  #0072ce  2 paths
-    L6                           badge L6  #797fbc  2 paths
-    L7                           badge L7  #b2600b  2 paths
-    L11                          badge     #97d700  2 paths
-    L10N                         badge     #02aeec  4 paths
-    L9N                          badge     #fe5000  4 paths
-    L12                          badge     #b2aed3  1 paths
-barcelona: saved 58 KB
-lisbon: attempt 1
-lisbon: ok, 4 lines, 50 stations, 2316 points, 0 MB downloaded
-    Amarela                      badge     #f4bc18  2 paths
-    Azul                         badge     #4e84c4  3 paths
-    Verde                        badge     #00aaa6  2 paths
-    Vermelha                     badge     #df096f  2 paths
-lisbon: saved 20 KB
-athens: attempt 1
-athens: ok, 3 lines, 66 stations, 3814 points, 0 MB downloaded
-    Μ1                           badge Μ1  #007a33  2 paths
-    Μ3                           badge Μ3  #10069f  2 paths
-    Μ2                           badge Μ2  #da291c  2 paths
-athens: saved 34 KB
-istanbul: attempt 1
-istanbul: ok, 11 lines, 160 stations, 5160 points, 0 MB downloaded
-    F2                           badge F2  #7c7358  4 paths
-    M1A                          badge     #ee3124  6 paths
-    M4                           badge M4  #e91e76  2 paths
-    M3                           badge M3  #00a8e1  2 paths
-    M9                           badge M9  #f0e514  2 paths
-    M2                           badge M2  #009944  3 paths
-    M6                           badge M6  #caa977  5 paths
-    M5                           badge M5  #683064  2 paths
-    M7                           badge M7  #f89aba  2 paths
-    M8                           badge M8  #447abe  2 paths
-    M11                          badge     #ab548f  2 paths
-istanbul: saved 48 KB
-kyiv: attempt 1
-kyiv: ok, 3 lines, 75 stations, 1317 points, 0 MB downloaded
-    Sviatoshynsko-Brovarska Line badge M1  #dd2a26  2 paths
-    Syretsko-Pecherska Line      badge M3  #35ab52  2 paths
-    Obolonsko-Teremkivska Line   badge M2  #2782c5  2 paths
-kyiv: saved 15 KB
-stpetersburg: attempt 1
-stpetersburg: ok, 6 lines, 73 stations, 2404 points, 0 MB downloaded
-    3                            badge 3   #28a046  2 paths
-    4                            badge 4   #f7941d  2 paths
-    1                            badge 1   #dc2828  2 paths
-    2                            badge 2   #1e64c8  2 paths
-    5                            badge 5   #8c46a0  2 paths
-    6                            badge 6   #965a32  2 paths
-stpetersburg: saved 23 KB
-bangkok: attempt 1
-bangkok: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: network error: timeout: global | overpass.kumi.systems: network error: timeout: global
-bangkok: attempt 2
-bangkok: ok, 6 lines, 109 stations, 3231 points, 0 MB downloaded
-    สุขุมวิท                     badge     #65b724  2 paths
-    MRT-BL                       badge     #1e398d  2 paths
-    สีลม                         badge     #02817d  3 paths
-    MRT Purple                   badge     #893b90  2 paths
-    APM Gold Line                badge     #a58704  2 paths
-    Suvarnabhumi Airport Automated People Move badge     #dc1ebf  2 paths
-bangkok: saved 34 KB
-taipei: attempt 1
-taipei: ok, 13 lines, 171 stations, 10343 points, 1 MB downloaded
-    Nangang-Banqiao-Tucheng Line badge BL  #007ec7  2 paths
-    Wenhu Line                   badge BR  #a74c00  2 paths
-    Taipower Building => Songshan badge G   #1e7b54  2 paths
-    A                            badge A   #2c5aa5  2 paths
-    MRT red line (Xinbeitou Branch Line) badge     #f890a5  2 paths
-    Circular Line Northbound     badge Y   #ffd900  2 paths
-    Tamsui–Xinyi line            badge R   #ff0000  2 paths
-    Zhonghe–Xinlu line           badge O   #f7941d  4 paths
-    G                            badge G   #cedc00  2 paths
-    Sanying Line                 badge LB  #6db7d0  2 paths
-    V                            badge V   #febeb5  4 paths
-    A                            badge A   #d4cde7  2 paths
-    Ankeng Light Rail (Eastbound) badge K   #c3b091  2 paths
-taipei: saved 92 KB
-kualalumpur: attempt 1
-kualalumpur: ok, 6 lines, 151 stations, 8633 points, 0 MB downloaded
-    KJ                           badge KJ  #e0115f  2 paths
-    SP                           badge SP  #721422  2 paths
-    AG                           badge AG  #fe8e10  2 paths
-    9                            badge 9   #008000  2 paths
-    Shah Alam Line (Johan Setia --> Bandar Utama) badge 11  #87cefa  2 paths
-    12                           badge 12  #ffcc00  2 paths
-kualalumpur: saved 78 KB
-jakarta: attempt 1
-jakarta: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: network error: timeout: global | overpass.kumi.systems: HTTP 504 <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
-jakarta: attempt 2
-jakarta: ok, 6 lines, 46 stations, 3152 points, 0 MB downloaded
-    M                            badge M   #ce0037  2 paths
-    S                            badge S   #f16227  2 paths
-    Kalayang                     badge     #28a046  2 paths
-    CB                           badge CB  #20409a  2 paths
-    BK                           badge BK  #0e6938  2 paths
-    TB                           badge TB  #ffc000  2 paths
-jakarta: saved 27 KB
-manila: attempt 1
-manila: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: HTTP 504 <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: network error: timeout: global
-manila: attempt 2
-manila: ok, 3 lines, 51 stations, 1389 points, 0 MB downloaded
-    3                            badge 3   #ffcc00  2 paths
-    LRT Line 2                   badge 2   #800080  2 paths
-    LRT Line 1                   badge 1   #008000  3 paths
-manila: saved 14 KB
-mumbai: attempt 1
-mumbai: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: network error: timeout: global | overpass.kumi.systems: network error: timeout: global
-mumbai: attempt 2
-mumbai: ok, 7 lines, 126 stations, 3407 points, 0 MB downloaded
-    1                            badge 1   #1e64c8  2 paths
-    3                            badge 3   #dc1e40  2 paths
-    Green Line (u/c)             badge 4   #28a046  3 paths
-    2                            badge 2   #fac814  4 paths
-    7                            badge 7   #dc2828  4 paths
-    N1                           badge N1  #77248b  2 paths
-    Mumbai Metro Line 11         badge     #1edc40  1 paths
-mumbai: saved 34 KB
+kolkata: attempt 1
+kolkata: ok, 5 lines, 57 stations, 1825 points, 0 MB downloaded
+                                 badge     #0000ff  2 paths
+    Green                        badge     #28a046  2 paths
+    Purple                       badge     #800080  2 paths
+    Orange                       badge     #f47421  2 paths
+    Yellow                       badge     #ffff00  2 paths
+kolkata: saved 18 KB
+bangalore: attempt 1
+bangalore: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: HTTP 504 <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: network error: timeout: global
+bangalore: attempt 2
+bangalore: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: HTTP 504 <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: HTTP 504 <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+bangalore: attempt 3
+bangalore: ok, 4 lines, 90 stations, 3262 points, 0 MB downloaded
+    Purple                       badge     #e542de  2 paths
+    Green Line (Silk Institute -> Madavara) badge     #009933  3 paths
+    Yellow                       badge     #fac814  2 paths
+    Pink                         badge     #ff49a7  2 paths
+bangalore: saved 30 KB
+dubai: attempt 1
+dubai: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: network error: timeout: global | overpass.kumi.systems: network error: timeout: global
+dubai: attempt 2
+dubai: ok, 2 lines, 54 stations, 1302 points, 0 MB downloaded
+    Red1                         badge     #cc0000  4 paths
+    Green                        badge     #00cc00  2 paths
+dubai: saved 13 KB
+busan: attempt 1
+busan: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: HTTP 504 <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: HTTP 502 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.30.7</center> </body> </html>
+busan: attempt 2
+busan: ok, 5 lines, 127 stations, 3585 points, 0 MB downloaded
+    Busan Metro Line 2 (Green Line) badge 2   #81bf48  2 paths
+    Busan Metro Line 3           badge 3   #bb8c00  2 paths
+    1                            badge 1   #f06a00  2 paths
+    Busan–Gimhae Light Rail Transit badge     #8652a1  2 paths
+    Busan Metro Line 4           badge 4   #217dcb  2 paths
+busan: saved 35 KB
+tianjin: attempt 1
+tianjin: ok, 12 lines, 247 stations, 6869 points, 0 MB downloaded
+    9                            badge 9   #063a91  2 paths
+    1                            badge 1   #bd0016  2 paths
+    2                            badge 2   #ece114  2 paths
+    3                            badge 3   #128bbe  2 paths
+    5                            badge 5   #fb6f14  2 paths
+    6                            badge 6   #9f216f  2 paths
+    4                            badge 4   #1c7736  4 paths
+    8                            badge 8   #602e7c  2 paths
+    10                           badge 10  #b9cf09  2 paths
+    11                           badge 11  #004998  2 paths
+    Jinjing line                 badge     #f8b5c4  2 paths
+    7                            badge 7   #b17833  2 paths
+tianjin: saved 68 KB
+chongqing: attempt 1
+chongqing: ok, 11 lines, 226 stations, 11908 points, 1 MB downloaded
+    1                            badge 1   #e4002b  2 paths
+    6                            badge 6   #f67599  6 paths
+    Loop line                    badge 环   #f2a900  2 paths
+    5                            badge 5   #00a3e0  2 paths
+    4                            badge 4   #dc8633  2 paths
+    10                           badge 10  #3c1053  7 paths
+    JT                           badge JT  #1e47dc  2 paths
+    4–环–5                        badge     #c16c18  2 paths
+    9                            badge 9   #862041  4 paths
+    18                           badge 18  #2cd5c4  2 paths
+    15                           badge 15  #0057b8  9 paths
+chongqing: saved 107 KB
+xian: attempt 1
+xian: ok, 12 lines, 249 stations, 5676 points, 0 MB downloaded
+    1                            badge 1   #0077c8  2 paths
+    2                            badge 2   #ef3340  2 paths
+    3                            badge 3   #b688a9  2 paths
+    4                            badge 4   #39b09e  2 paths
+    14                           badge 14  #00c1d5  2 paths
+    9                            badge 9   #ff9e1b  2 paths
+    5                            badge 5   #a6e35f  2 paths
+    6                            badge 6   #485cc7  2 paths
+    16                           badge 16  #ea8464  2 paths
+    10                           badge 10  #009f4d  2 paths
+    8                            badge 8   #e6b10b  2 paths
+    15                           badge 15  #e06287  2 paths
+xian: saved 59 KB
+sydney: attempt 1
+sydney: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: HTTP 504 <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: network error: timeout: global
+sydney: attempt 2
+sydney: ok, 16 lines, 512 stations, 130113 points, 15 MB downloaded
+    Airport & South Line         badge T8  #00954c  4 paths
+    Cumberland Line              badge T5  #c4258f  5 paths
+    Melbourne Sydney XPT Master  badge     #891edc  38 paths
+    Canberra Xplorer             badge     #991edc  3 paths
+    Griffith Xplorer             badge     #1e9fdc  21 paths
+    Inner West & Leppington Line badge T2  #0098cd  5 paths
+    Eastern Suburbs & Illawarra Line badge T4  #005aa3  17 paths
+    Northern Line                badge T9  #d11f2f  13 paths
+    Blue Mountains Line          badge     #f99d1c  13 paths
+    Lidcombe & Bankstown Line    badge T6  #783d1d  2 paths
+    North West Xplorer 224       badge     #e56e0f  21 paths
+    Olympic Park Line            badge T7  #6f818e  1 paths
+    Metro North West & Bankstown Line badge M1  #168388  2 paths
+    Inner West & Liverpool Line  badge T3  #f37021  2 paths
+    Southern Highlands Line      badge     #008a45  2 paths
+    Melbourne to Sydney XPT      badge     #dc1e73  1 paths
+sydney: saved 1071 KB
+melbourne: attempt 1
+melbourne: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: network error: timeout: global | overpass.kumi.systems: network error: timeout: global
+melbourne: attempt 2
+melbourne: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: network error: timeout: global | overpass.kumi.systems: HTTP 504 <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+melbourne: attempt 3
+melbourne: ok, 9 lines, 493 stations, 30695 points, 10 MB downloaded
+    Glen Waverley Line           badge     #152c6b  31 paths
+    Stony Point => Frankston     badge     #028430  10 paths
+    Cross City Group             badge     #f178af  11 paths
+    Mernda Line                  badge     #be1014  8 paths
+    Flinders Street => Flemington Racecourse (express North Melbourne => Showgrounds) badge     #95979a  10 paths
+    Metro Tunnel                 badge     #34ace1  7 paths
+    Upfield Line                 badge     #ffbe00  7 paths
+    Metro Tunnel                 badge     #279fd5  13 paths
+    City Circle                  badge     #0072ce  1 paths
+melbourne: saved 270 KB
+brisbane: attempt 1
+brisbane: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: network error: timeout: global | overpass.kumi.systems: HTTP 504 <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+brisbane: attempt 2
+brisbane: ok, 11 lines, 315 stations, 69797 points, 8 MB downloaded
+    T5                           badge T5  #ffc425  5 paths
+    T1                           badge T1  #27855a  10 paths
+    T3                           badge T3  #9b60a6  3 paths
+    T6                           badge T6  #d53e45  2 paths
+    T4                           badge T4  #4778b2  6 paths
+    T2                           badge T2  #6cc6e9  2 paths
+    Caboolture                   badge     #008752  1 paths
+    Tilt Train                   badge     #a1afae  15 paths
+    Spirit of Queensland         badge     #0069b4  17 paths
+    Spirit of the Outback        badge     #e36307  32 paths
+    Westlander                   badge     #fbba00  12 paths
+brisbane: saved 577 KB
+perth: attempt 1
+perth: ok, 9 lines, 101 stations, 9521 points, 0 MB downloaded
+                                 badge     #002f6c  2 paths
+                                 badge     #cb6015  2 paths
+                                 badge     #949300  2 paths
+                                 badge     #ab72c2  2 paths
+                                 badge     #910048  2 paths
+                                 badge     #008c95  3 paths
+                                 badge     #f2a900  2 paths
+                                 badge     #d32737  2 paths
+                                 badge     #000000  2 paths
+perth: saved 81 KB
+santiago: attempt 1
+santiago: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: network error: timeout: global | overpass.kumi.systems: HTTP 504 <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+santiago: attempt 2
+santiago: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: network error: timeout: global | overpass.kumi.systems: network error: timeout: global
+santiago: attempt 3
+santiago: ok, 10 lines, 142 stations, 5188 points, 0 MB downloaded
+    Línea 4                      badge L4  #292d91  2 paths
+    Línea 1                      badge L1  #cc0000  2 paths
+    Línea 5                      badge L5  #006633  2 paths
+    Línea 6                      badge L6  #8e16a1  3 paths
+    Línea 4A                     badge     #0099ff  2 paths
+    Línea 3                      badge L3  #83441d  2 paths
+    Línea 2                      badge L2  #ffbe2e  2 paths
+    Línea 7                      badge L7  #868383  2 paths
+    Propuesta de Extensión Línea 7 badge L7  #8a8585  2 paths
+    Línea A                      badge     #00ffff  1 paths
+santiago: saved 48 KB
+buenosaires: attempt 1
+buenosaires: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: network error: timeout: global | overpass.kumi.systems: network error: timeout: global
+buenosaires: attempt 2
+buenosaires: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: network error: timeout: global | overpass.kumi.systems: HTTP 504 <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+buenosaires: attempt 3
+buenosaires: ok, 8 lines, 106 stations, 1640 points, 0 MB downloaded
+    TC                           badge TC  #37bbed  2 paths
+    A                            badge A   #1ca4cb  2 paths
+    B                            badge B   #c20924  2 paths
+    C                            badge C   #003ea1  2 paths
+    D                            badge D   #217861  2 paths
+    E                            badge E   #6b297e  2 paths
+    H                            badge H   #f4cc21  2 paths
+    FCES                         badge     #3ddc1e  5 paths
+buenosaires: saved 17 KB
+rio: attempt 1
+rio: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: HTTP 502 <html> <head><title>502 Bad Gateway</title></head> <body> <center><h1>502 Bad Gateway</h1></center> <hr><center>nginx/1.30.7</center> </body> </html> | overpass.kumi.systems: HTTP 504 <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+rio: attempt 2
+rio: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: network error: timeout: global | overpass.kumi.systems: network error: timeout: global
+rio: attempt 3
+rio: overpass-api.de: HTTP 504 <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.private.coffee: network error: timeout: global | overpass.kumi.systems: network error: timeout: global
+rio: gave up for tonight
+suzhou: attempt 1
+suzhou: ok, 15 lines, 346 stations, 9179 points, 0 MB downloaded
+    Wuxi Metro Line 1            badge 1   #f03b3f  2 paths
+    Wuxi Metro Line 2            badge 2   #00a43c  2 paths
+    2                            badge 2   #e60000  2 paths
+    Line 17                      badge 17  #c09c83  2 paths
+    1                            badge 1   #5cb439  2 paths
+    4                            badge 4   #0072ce  3 paths
+    4                            badge 4   #1ec5dc  1 paths
+    3                            badge 3   #f57b00  2 paths
+    Wuxi Metro Line 3            badge 3   #00a9e0  2 paths
+    5                            badge 5   #e93cac  2 paths
+    Wuxi Metro Line 4            badge 4   #800080  2 paths
+    11                           badge 11  #f1c6a6  2 paths
+    6                            badge 6   #3fb9e4  3 paths
+    8                            badge 8   #a09200  2 paths
+    7                            badge 7   #a77bca  2 paths
+suzhou: saved 91 KB
+qingdao: attempt 1
+qingdao: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: network error: timeout: global | overpass.kumi.systems: network error: timeout: global
+qingdao: attempt 2
+qingdao: ok, 8 lines, 179 stations, 4924 points, 0 MB downloaded
+    3                            badge 3   #006dbb  2 paths
+    2                            badge 2   #c42c05  2 paths
+    西海岸快线                        badge     #00ab84  2 paths
+    蓝谷快线                         badge     #3850a2  2 paths
+    1                            badge 1   #f7b000  2 paths
+    8                            badge 8   #df1995  2 paths
+    4                            badge 4   #007a33  2 paths
+    6                            badge 6   #6cace4  2 paths
+qingdao: saved 48 KB
+dalian: attempt 1
+dalian: ok, 8 lines, 111 stations, 6737 points, 0 MB downloaded
+    Dalian Metro Line 3 (Jiuli Branch) badge 3   #dd00bb  4 paths
+    2                            badge 2   #0066a1  2 paths
+    Dalian Metro Line 12 (Westbound) badge 12  #523e98  2 paths
+    1                            badge 1   #42b227  1 paths
+    1                            badge 1   #dc2a1e  1 paths
+    Dalian Metro Line 13         badge 13  #ffe400  2 paths
+    5                            badge 5   #e60012  2 paths
+    3                            badge 3   #dc241e  1 paths
+dalian: saved 59 KB
+shenyang: attempt 1
+shenyang: ok, 6 lines, 146 stations, 2408 points, 0 MB downloaded
+    Shenyang Metro Line 1 (Eastbound) badge 1   #b63f1f  2 paths
+    Shenyang Metro Line 2 (Northbound) badge 2   #e5703a  2 paths
+    Shenyang Metro Line 9 (Eastbound) badge 9   #017cbf  2 paths
+    Shenyang Metro Line 10       badge 10  #62aa3c  2 paths
+    Shenyang Metro Line 4 (Northbound) badge 4   #4b0082  2 paths
+    Shenyang Metro Line 3 (Eastbound) badge 3   #ff007f  2 paths
+shenyang: saved 27 KB
+harbin: attempt 1
+harbin: ok, 3 lines, 73 stations, 1292 points, 0 MB downloaded
+    Harbin Metro Line 1 (Southbound) badge 1   #c8102e  2 paths
+    Harbin Metro Line 3 (Outer)  badge 3   #ffc72c  2 paths
+    Harbin Metro Line 2 (Westbound) badge 2   #00ae59  2 paths
+harbin: saved 14 KB
+changchun: attempt 1
+changchun: ok, 7 lines, 122 stations, 1720 points, 0 MB downloaded
+    3                            badge 3   #009943  1 paths
+    4                            badge 4   #7d4697  2 paths
+    Line 1                       badge 1   #e50011  1 paths
+    Changchun Subway Line 8      badge 8   #25b7bc  2 paths
+    Changchun Rail Transit Line 2 badge 2   #3b6a96  2 paths
+    Changchun Rail Transit Line 1 badge 1   #dc2a1e  1 paths
+    Changchun Rail Transit Line 6 badge 6   #e88f99  2 paths
+changchun: saved 21 KB
 muni: saved in the old format, fetching again
 lametro: saved in the old format, fetching again
 tokyometro: already saved, skipping
@@ -254,5 +312,24 @@ frankfurt: already saved, skipping
 prague: already saved, skipping
 budapest: already saved, skipping
 warsaw: already saved, skipping
+amsterdam: already saved, skipping
+brussels: already saved, skipping
+stockholm: already saved, skipping
+oslo: already saved, skipping
+helsinki: already saved, skipping
+milan: already saved, skipping
+rome: already saved, skipping
+barcelona: already saved, skipping
+lisbon: already saved, skipping
+athens: already saved, skipping
+istanbul: already saved, skipping
+kyiv: already saved, skipping
+stpetersburg: already saved, skipping
+bangkok: already saved, skipping
+taipei: already saved, skipping
+kualalumpur: already saved, skipping
+jakarta: already saved, skipping
+manila: already saved, skipping
+mumbai: already saved, skipping
 shinkansen: already saved, skipping
-finished, 1 system(s) missing, 213 left for the next night
+finished, 1 system(s) missing, 194 left for the next night
