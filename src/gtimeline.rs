@@ -52,9 +52,9 @@ const MIN_TRACK_KM: f64 = 0.1;
 /// only its first and last fix are kept, instead of a scribble.
 const STAY_RADIUS_M: f64 = 30.0;
 const STAY_SECS: f64 = 300.0;
-/// The most recent this many days are kept; a phone can hold years, and a hundred tracks on
-/// the globe at once helps nobody.
-pub const MAX_DAYS: usize = 200;
+/// The most recent this many days are kept (about thirteen years): effectively everything, but a
+/// damaged file cannot fill the tracks folder without end.
+pub const MAX_DAYS: usize = 5000;
 const EARTH_M: f64 = 6_371_000.0;
 
 // ------------------------------------------------------------------ small readers
