@@ -216,7 +216,7 @@ impl App {
                             }
                         }
                         if self.tracks.items.is_empty() {
-                            ui.small("No tracks yet. Drop a .kml file onto this window to add one.");
+                            ui.small("No tracks yet. Drop a .kml file (or a Google Maps Timeline .json) onto this window to add one.");
                         } else {
                             egui::ScrollArea::vertical().max_height(230.0).auto_shrink([true, true]).show(ui, |ui| {
                                 for (i, it) in self.tracks.items.iter_mut().enumerate() {

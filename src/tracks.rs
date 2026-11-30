@@ -152,6 +152,10 @@ pub struct TrackSet {
     pub snap_prefer: f32,
     /// A line about the last import, for the Layers panel.
     pub message: String,
+    /// Files a Timeline import has just written into the tracks folder, waiting to be read in.
+    refresh: Arc<Mutex<Vec<String>>>,
+    /// What the Timeline import has to say when it is done (or why it could not).
+    note: Arc<Mutex<Option<String>>>,
 }
 
 const COLORS: [[u8; 3]; 6] = [[255, 87, 34], [0, 176, 255], [233, 30, 99], [255, 193, 7], [0, 200, 83], [170, 0, 255]];
@@ -192,6 +196,36 @@ fn read_file(path: &Path) -> Vec<Track> {
     kml::parse(&text, &stem).into_iter().map(|p| build(p, &file)).collect()
 }
 
+/// The biggest Timeline file read: the JSON is held in memory as a tree, several times its size.
+const MAX_TIMELINE_BYTES: u64 = 400 * 1024 * 1024;
+
+/// Turns a Google Maps Timeline file into `Timeline_<date>.kml` files in `dir`. Returns the file
+/// names written and a line for the user; the error is a line for the user too.
+fn convert_timeline(path: &Path, dir: &Path) -> Result<(Vec<String>, String), String> {
+    let name = path.file_name().map(|n| n.to_string_lossy().to_string()).unwrap_or_default();
+    let size = std::fs::metadata(path).map_err(|e| format!("Could not open {name}: {e}"))?.len();
+    if size > MAX_TIMELINE_BYTES {
+        return Err(format!("{name} is too big ({} MB) to read; export a shorter period", size / 1_048_576));
+    }
+    let bytes = std::fs::read(path).map_err(|e| format!("Could not read {name}: {e}"))?;
+    let found = crate::gtimeline::days(&String::from_utf8_lossy(&bytes)).map_err(|e| format!("{name}: {e}"))?;
+    drop(bytes);
+    if found.days.is_empty() {
+        return Err(format!("{name} holds no movement (days of at least 100 m) to show"));
+    }
+    let mut files = Vec::with_capacity(found.days.len());
+    for d in &found.days {
+        let file = crate::gtimeline::file_name(d);
+        std::fs::write(dir.join(&file), crate::gtimeline::kml(d)).map_err(|e| format!("Could not save {file}: {e}"))?;
+        files.push(file);
+    }
+    let mut line = format!("Added {} day(s) from {name}", found.days.len());
+    if found.older_dropped > 0 {
+        line.push_str(&format!(" (the {} oldest left out; the last {} days are kept)", found.older_dropped, crate::gtimeline::MAX_DAYS));
+    }
+    Ok((files, line))
+}
+
 fn is_kml(p: &Path) -> bool {
     p.extension().map_or(false, |e| e.to_string_lossy().eq_ignore_ascii_case("kml"))
 }
@@ -223,7 +257,7 @@ impl TrackSet {
         let dir = data_dir.join("tracks");
         let _ = std::fs::create_dir_all(&dir);
         adopt_old_files(&legacy_dir.join("tracks"), &dir);
-        let set = TrackSet { ctx: ctx.clone(), dir: dir.clone(), items: Vec::new(), incoming: Arc::new(Mutex::new(Vec::new())), cache: Arc::new(DiskCache::new()), snapping: Arc::new(AtomicBool::new(false)), snap_prefer: 1.0, message: String::new() };
+        let set = TrackSet { ctx: ctx.clone(), dir: dir.clone(), items: Vec::new(), incoming: Arc::new(Mutex::new(Vec::new())), cache: Arc::new(DiskCache::new()), snapping: Arc::new(AtomicBool::new(false)), snap_prefer: 1.0, message: String::new(), refresh: Arc::new(Mutex::new(Vec::new())), note: Arc::new(Mutex::new(None)) };
         let incoming = set.incoming.clone();
         let ctx = ctx.clone();
         let _ = std::thread::Builder::new().name("tracks-load".into()).spawn(move || {
@@ -329,6 +363,23 @@ impl TrackSet {
             t.color = COLORS[self.items.len() % COLORS.len()];
             self.items.push(Item { track: Arc::new(t), shown: true });
         }
+        // days a Timeline import has written: a few per frame, so a long history does not stall one
+        let files: Vec<String> = {
+            let mut q = self.refresh.lock().unwrap();
+            let n = q.len().min(8);
+            let first: Vec<String> = q.drain(..n).collect();
+            first
+        };
+        for f in files {
+            self.reload_file(&f);
+        }
+        if self.refresh.lock().unwrap().is_empty() {
+            if let Some(n) = self.note.lock().unwrap().take() {
+                self.message = n;
+            }
+        } else {
+            self.ctx.request_repaint();
+        }
     }
 
     /// Reads a file in the tracks folder again (the phone sent a newer copy); its tracks replace the
@@ -347,10 +398,37 @@ impl TrackSet {
         self.message = format!("Updated {file}");
     }
 
-    /// Copies a dropped `.kml` into the tracks folder and reads it.
+    /// Reads a dropped Google Maps Timeline `.json` on a worker thread (they can be tens of
+    /// megabytes): every day of movement in it becomes a `Timeline_<date>.kml` in the tracks
+    /// folder and is picked up by `poll`.
+    fn import_timeline(&mut self, path: &Path) {
+        self.message = "Reading the Timeline file...".to_string();
+        let (path, dir, refresh, note, ctx) = (path.to_path_buf(), self.dir.clone(), self.refresh.clone(), self.note.clone(), self.ctx.clone());
+        let spawned = std::thread::Builder::new().name("tracks-timeline".into()).spawn(move || {
+            let text = match convert_timeline(&path, &dir) {
+                Ok((files, text)) => {
+                    refresh.lock().unwrap().extend(files);
+                    text
+                }
+                Err(e) => e,
+            };
+            *note.lock().unwrap() = Some(text);
+            ctx.request_repaint();
+        });
+        if spawned.is_err() {
+            self.message = "Could not start reading the Timeline file".to_string();
+        }
+    }
+
+    /// Copies a dropped `.kml` into the tracks folder and reads it; a Google Maps Timeline
+    /// `.json` is converted into one track per day.
     pub fn import(&mut self, path: &Path) {
+        if path.extension().map_or(false, |e| e.to_string_lossy().eq_ignore_ascii_case("json")) {
+            self.import_timeline(path);
+            return;
+        }
         if !is_kml(path) {
-            self.message = format!("{} is not a .kml file", path.file_name().map(|n| n.to_string_lossy().to_string()).unwrap_or_default());
+            self.message = format!("{} is not a .kml or Timeline .json file", path.file_name().map(|n| n.to_string_lossy().to_string()).unwrap_or_default());
             return;
         }
         let stem = path.file_stem().map(|n| n.to_string_lossy().to_string()).unwrap_or_else(|| "track".into());
@@ -544,6 +622,45 @@ mod tests {
         assert_eq!(set.items.len(), 2, "replaced, not added");
         assert_eq!(set.items[0].track.name, "Longer walk");
         assert!(!set.items[0].shown && set.items[0].track.color == color, "keeps what the user chose");
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn a_timeline_json_becomes_one_track_per_day_and_a_second_import_replaces_them() {
+        let dir = std::env::temp_dir().join(format!("rmaps-tracks-gtl-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&dir);
+        let mut set = TrackSet::new(&egui::Context::default(), &dir, &dir);
+        let mut pts = Vec::new();
+        for (day, base) in [("2026-11-27", 0.0), ("2026-11-28", 0.01)] {
+            for i in 0..4 {
+                pts.push(format!(r#"{{"point":"{:.5}°, -122.40000°","time":"{day}T09:{:02}:00.000-08:00"}}"#, 37.78 + base + i as f64 * 0.001, i * 3));
+            }
+        }
+        let (a, b) = (pts[..4].join(","), pts[4..].join(","));
+        let doc = format!(
+            r#"{{"semanticSegments":[{{"startTime":"2026-11-27T09:00:00.000-08:00","timelinePath":[{a}]}},{{"startTime":"2026-11-28T09:00:00.000-08:00","timelinePath":[{b}]}}]}}"#
+        );
+        let json = dir.join("Timeline.json");
+        std::fs::write(&json, &doc).unwrap();
+        let (files, line) = convert_timeline(&json, set.dir()).unwrap();
+        assert_eq!(files, vec!["Timeline_2026-11-27.kml".to_string(), "Timeline_2026-11-28.kml".to_string()]);
+        assert!(line.starts_with("Added 2 day(s)"), "{line}");
+        set.refresh.lock().unwrap().extend(files.clone());
+        *set.note.lock().unwrap() = Some(line);
+        set.poll();
+        assert_eq!(set.items.len(), 2);
+        assert_eq!(set.items[0].track.name, "2026-11-27 09:00-09:09");
+        assert!(set.items[0].track.km > 0.3, "{}", set.items[0].track.km);
+        assert!(set.message.starts_with("Added 2 day(s)"));
+        // the same export again: the days are replaced in place, not added twice
+        set.items[0].shown = false;
+        set.refresh.lock().unwrap().extend(files);
+        set.poll();
+        assert_eq!(set.items.len(), 2);
+        assert!(!set.items[0].shown);
+        // a file that is not a Timeline export says so
+        std::fs::write(&json, r#"{"hello":1}"#).unwrap();
+        assert!(convert_timeline(&json, set.dir()).unwrap_err().contains("not a Google Maps Timeline file"));
         let _ = std::fs::remove_dir_all(&dir);
     }
 

@@ -14,6 +14,7 @@ mod fly;
 mod fonts;
 mod globe;
 mod gpu;
+mod gtimeline;
 mod json;
 mod kml;
 mod layers;
@@ -647,7 +648,8 @@ impl eframe::App for App {
             }
         }
         self.search.poll();
-        // A .kml file dropped on the window becomes a GPS track.
+        // A .kml file dropped on the window becomes a GPS track; a Google Maps Timeline .json
+        // becomes one track per day.
         let dropped: Vec<std::path::PathBuf> = ctx.input(|i| i.raw.dropped_files.iter().filter_map(|f| f.path.clone()).collect());
         for path in dropped {
             self.tracks.import(&path);
