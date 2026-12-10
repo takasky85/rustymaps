@@ -1,255 +1,314 @@
-saopaulorail: attempt 1
-saopaulorail: ok, 5 lines, 41 stations, 3750 points, 0 MB downloaded
-    10                           badge 10  #00ced1  2 paths
-    8                            badge 8   #808080  2 paths
-    11                           badge 11  #ff7f50  2 paths
-    12                           badge 12  #1c146b  2 paths
-    10                           badge 10  #431edc  1 paths
-saopaulorail: saved 32 KB
-mexicorail: attempt 1
-mexicorail: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
-mexicorail: attempt 2
-mexicorail: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
-mexicorail: attempt 3
-mexicorail: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
-mexicorail: gave up for tonight
-cairorail: attempt 1
-cairorail: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
-cairorail: attempt 2
-cairorail: answer contained no lines
-cairorail: attempt 3
-cairorail: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
-cairorail: gave up for tonight
-delhirail: attempt 1
-delhirail: ok, 2 lines, 29 stations, 1941 points, 0 MB downloaded
-    Delhi Ring Railway           badge     #1edc70  3 paths
-    Delhi–Meerut RapidX          badge     #f0631e  5 paths
-delhirail: saved 17 KB
-buenosairesrail: attempt 1
-buenosairesrail: ok, 1 lines, 256 stations, 15360 points, 2 MB downloaded
-    LM                           badge LM  #37bbed  86 paths
-buenosairesrail: saved 133 KB
-kolkatarail: attempt 1
-kolkatarail: answer contained no lines
-kolkatarail: attempt 2
-kolkatarail: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
-kolkatarail: attempt 3
-kolkatarail: answer contained no lines
-kolkatarail: gave up for tonight
-dhakarail: attempt 1
-dhakarail: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
-dhakarail: attempt 2
-dhakarail: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
-dhakarail: attempt 3
-dhakarail: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
-dhakarail: gave up for tonight
-karachirail: attempt 1
-karachirail: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
-karachirail: attempt 2
-karachirail: answer contained no lines
-karachirail: attempt 3
-karachirail: answer contained no lines
-karachirail: gave up for tonight
-manilarail: attempt 1
-manilarail: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
-manilarail: attempt 2
-manilarail: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
-manilarail: attempt 3
-manilarail: ok, 2 lines, 17 stations, 547 points, 0 MB downloaded
-    SS                           badge SS  #8c1edc  2 paths
-    MNC                          badge     #28a046  2 paths
-manilarail: saved 5 KB
-riorail: attempt 1
-riorail: ok, 3 lines, 25 stations, 594 points, 0 MB downloaded
-    Linha Paracambi              badge     #5194c4  1 paths
-    SAR-VIN                      badge     #d1aa00  1 paths
-    SAR-GIM                      badge     #ffd000  2 paths
-riorail: saved 5 KB
-istanbulrail: attempt 1
-istanbulrail: ok, 16 lines, 59 stations, 47693 points, 3 MB downloaded
-    Ankara Express               badge     #1edcbf  4 paths
-    Marmaray                     badge B1  #dc1e8f  2 paths
-    Halkalı - Bahçeşehir Banliyö Hattı badge B2  #77787c  1 paths
-    M11                          badge     #ab548f  2 paths
-    Gebze - Halkalı High Standard Railway badge     #3a1edc  6 paths
-    Konya - İstanbul YHT Hattı   badge     #1edc56  5 paths
-    Karaman - İstanbul YHT Hattı badge     #dc471e  5 paths
-    Eskişehir - İstanbul YHT Hattı badge     #1edc50  5 paths
-    Sivas - İstanbul YHT Hattı   badge     #dc891e  5 paths
-    Ankara - İstanbul YHT Hattı  badge     #dc1e1e  6 paths
-    İstanbul - Ankara YHT Hattı  badge     #1edc9c  7 paths
-    İstanbul - Karaman YHT Hattı badge     #2d1edc  6 paths
-    İstanbul - Eskişehir YHT Hattı badge     #50dc1e  5 paths
-    İstanbul - Konya YHT Hattı   badge     #1e3ddc  5 paths
-    Istanbul - Sivas YHT Line    badge     #dc311e  8 paths
-    İstanbul - Uzunköprü Regional Train badge     #d8dc1e  2 paths
-istanbulrail: saved 384 KB
-osakaprivate: attempt 1
-osakaprivate: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
-osakaprivate: attempt 2
-osakaprivate: ok, 20 lines, 258 stations, 27698 points, 5 MB downloaded
-    Hankyū Kyoto Main Line       badge     #32cd32  20 paths
-    Hankyu Senri Line Local (Tenjinbashisuji-rokuchome => Kita-Senri) badge HK  #21ab36  25 paths
-    Hankyū Kobe Main Line        badge     #0000ff  40 paths
-    Hankyū Itami Line            badge HK  #007ac4  10 paths
-    NK                           badge NK  #27dc1e  2 paths
-    Nankai Airport Line Local (Namba => Kansai Airport) badge S   #969696  2 paths
-    Keihan Uji Line (Chushojima => Uji) badge KH  #5ba094  4 paths
-    Hanshin Main Line Local (Osaka-Umeda => Motomachi) badge HS  #1edc24  8 paths
-    Nankai Main Line Local (Wakayamashi => Namba) badge NK  #0065af  3 paths
-    Nankai Kōya Line             badge NK  #009a41  11 paths
-    Kintetsu Shigi Line Local (Shigisanguchi => Kawachi-Yamamoto) badge J   #4694d1  1 paths
-    Hankyu Kobe Main Line Local (Osaka-Umeda => Kobe-Sannomiya) badge HK  #0d6fb8  4 paths
-    Hankyū Takarazuka Main Line  badge HK  #f26627  4 paths
-    Hankyū Arashiyama Line       badge HK  #31b781  4 paths
-    Rapid Express (Kintetsu Nara => Kobe Sannomiya) badge     #5d1edc  1 paths
-    Rapid Express (Kobe Sannomiya => Kintetsu Nara) badge     #1edc6a  1 paths
-    Airport Express (Namba => Kansai Airport) badge     #ff4500  2 paths
-    Express Southern (Namba => Wakayamako) badge     #ffa500  1 paths
-    Nankai Main Line Sub-Express (Wakayamashi => Namba) badge     #04873e  3 paths
-    Nankai Main Line Express (Namba => Wakayamakō) badge     #ffb700  2 paths
-osakaprivate: saved 239 KB
-beijingrail: attempt 1
-beijingrail: ok, 15 lines, 26 stations, 11831 points, 3 MB downloaded
-    S106                         badge     #dc1e53  1 paths
-    S287                         badge     #11385b  15 paths
-    S501                         badge     #fabbcb  5 paths
-    S133                         badge     #dc4d1e  1 paths
-    S131                         badge     #dc471e  1 paths
-    S129                         badge     #1e50dc  1 paths
-    S127                         badge     #1e4adc  1 paths
-    S125                         badge     #1e44dc  1 paths
-    S123                         badge     #1e3ddc  1 paths
-    S121                         badge     #1edc37  1 paths
-    S112                         badge     #1edc4a  1 paths
-    S110                         badge     #1edc50  1 paths
-    S108                         badge     #dc1e34  1 paths
-    S104                         badge     #dc1e5a  1 paths
-    S102                         badge     #dc1e47  1 paths
-beijingrail: saved 97 KB
-shanghairail: attempt 1
-shanghairail: ok, 1 lines, 9 stations, 1007 points, 0 MB downloaded
-    Jinshan Railway              badge     #000000  2 paths
-shanghairail: saved 8 KB
-lagosrail: attempt 1
-lagosrail: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
-lagosrail: attempt 2
-lagosrail: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
-lagosrail: attempt 3
-lagosrail: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
-lagosrail: gave up for tonight
-muni: saved in the old format, fetching again
-muni: attempt 1
-muni: ok, 9 lines, 246 stations, 6559 points, 0 MB downloaded
-    Muni Metro N inbound         badge N   #0072bc  1 paths
-    Muni Metro T southbound      badge T   #e31c23  2 paths
-    Muni Metro K inbound         badge K   #5bb5c9  2 paths
-    Muni Metro M inbound         badge M   #00a94f  1 paths
-    Muni Powell/Hyde Cable Car outbound badge F   #a0522d  4 paths
-    Muni Metro L inbound         badge L   #92278f  1 paths
-    Muni California Cable Car outbound badge C   #913108  3 paths
-    Muni Metro J inbound         badge J   #f7941d  2 paths
-    Muni Metro S inbound         badge S   #ffc20e  2 paths
-muni: saved 67 KB
-lametro: saved in the old format, fetching again
-lametro: attempt 1
-lametro: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
-lametro: attempt 2
-lametro: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
-lametro: attempt 3
-lametro: overpass-api.de: HTTP 504 <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
-lametro: gave up for tonight
+muni: already saved, skipping
 tokyometro: already saved, skipping
 toei: already saved, skipping
-london: saved in the old format, fetching again
-london: attempt 1
-london: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
-london: attempt 2
-london: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
-london: attempt 3
-london: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
-london: gave up for tonight
-newyork: saved in the old format, fetching again
-newyork: attempt 1
-newyork: ok, 32 lines, 482 stations, 29284 points, 6 MB downloaded
-    1                            badge 1   #ee352e  2 paths
-    L                            badge L   #a7a9ac  2 paths
-    M                            badge M   #ff6319  6 paths
-    B                            badge B   #ff6319  4 paths
-    D                            badge D   #ff6319  7 paths
-    F                            badge F   #ff6319  4 paths
-    Z                            badge Z   #996633  3 paths
-    C                            badge C   #0039a6  2 paths
-    E                            badge E   #0039a6  6 paths
-    5                            badge 5   #00933c  7 paths
-    J                            badge J   #996633  6 paths
-    2                            badge 2   #ee352e  4 paths
-    3                            badge 3   #ee352e  2 paths
-    4                            badge 4   #00933c  9 paths
-    S                            badge S   #808183  6 paths
-    SIR                          badge     #08179c  5 paths
-    HOB–33                       badge     #0082c6  2 paths
-    JSQ–33                       badge     #fdb827  2 paths
-    HOB–WTC                      badge     #009e58  1 paths
-    NWK–WTC                      badge     #ef3941  1 paths
-    G                            badge G   #6cbe45  2 paths
-    6                            badge 6   #00933c  2 paths
-    7                            badge 7   #b933ad  2 paths
-    W                            badge W   #fccc0a  2 paths
-    N                            badge N   #fccc0a  6 paths
-    A                            badge A   #0039a6  10 paths
-    R                            badge R   #fccc0a  4 paths
-    Q                            badge Q   #fccc0a  4 paths
-    <6>                          badge     #009952  3 paths
-    <7>                          badge     #9a38a1  2 paths
-    JSQ–33 via HOB               badge     #1eb9dc  6 paths
-    <F>                          badge     #eb6800  2 paths
-newyork: saved 267 KB
-paris: saved in the old format, fetching again
-paris: attempt 1
-paris: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
-paris: attempt 2
-paris: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
-paris: attempt 3
-paris: ok, 18 lines, 332 stations, 10252 points, 1 MB downloaded
-    8                            badge 8   #e19bdf  4 paths
-    7                            badge 7   #fa9aba  5 paths
-    5                            badge 5   #ff7e2e  3 paths
-    14                           badge 14  #62259d  2 paths
-    4                            badge 4   #cf009e  2 paths
-    10                           badge 10  #c9910d  3 paths
-    12                           badge 12  #007852  4 paths
-    9                            badge 9   #b6bd00  3 paths
-    1                            badge 1   #ffcd00  2 paths
-    3                            badge 3   #837902  4 paths
-    11                           badge 11  #704b1c  2 paths
-    13                           badge 13  #6ec4e8  4 paths
-    3bis                         badge     #6ec4e8  2 paths
-    6                            badge 6   #6eca97  1 paths
-    2                            badge 2   #003ca6  1 paths
-    Orlyval                      badge     #ffcf00  4 paths
-    7bis                         badge     #6eca97  1 paths
-    Métro 15                     badge 15  #a50034  11 paths
-paris: saved 99 KB
+newyork: already saved, skipping
+paris: already saved, skipping
 moscow: saved in the old format, fetching again
+moscow: attempt 1
+moscow: ok, 15 lines, 245 stations, 9648 points, 1 MB downloaded
+    Circle line (Inner)          badge 5   #a35539  2 paths
+    Kaluzhsko-Rizhskaya line     badge 6   #f07e23  2 paths
+    9                            badge 9   #adacac  2 paths
+    4А                           badge 4А  #1ebcef  4 paths
+    3                            badge 3   #0072ba  2 paths
+    1                            badge 1   #e42313  2 paths
+    7                            badge 7   #943e90  2 paths
+    10                           badge 10  #bed12c  2 paths
+    Kalininskaya line            badge 8   #ffcd1c  4 paths
+    12                           badge 12  #bac8e8  2 paths
+    2                            badge 2   #4fb04f  2 paths
+    15                           badge 15  #f088b6  2 paths
+    11                           badge 11  #78c7c9  2 paths
+    16                           badge 16  #007763  2 paths
+    17                           badge 17  #474a51  2 paths
+moscow: saved 91 KB
 beijing: saved in the old format, fetching again
+beijing: attempt 1
+beijing: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+beijing: attempt 2
+beijing: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+beijing: attempt 3
+beijing: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+beijing: gave up for tonight
 shanghai: saved in the old format, fetching again
+shanghai: attempt 1
+shanghai: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+shanghai: attempt 2
+shanghai: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+shanghai: attempt 3
+shanghai: ok, 18 lines, 421 stations, 15414 points, 1 MB downloaded
+    Line 8                       badge 8   #009fdf  2 paths
+    Line 3                       badge 3   #ffd100  2 paths
+    Line 4                       badge 4   #5f259f  2 paths
+    Line 10                      badge 10  #c1a7e2  4 paths
+    Line 1                       badge 1   #e4002b  2 paths
+    Line 9                       badge 9   #71c5e8  2 paths
+    Line 13                      badge 13  #ef95cf  2 paths
+    Line 6                       badge 6   #d9017a  2 paths
+    Line 5                       badge 5   #ac4fc6  4 paths
+    Line 16                      badge 16  #2cd5c4  4 paths
+    12                           badge 12  #007b5f  2 paths
+    Line 11                      badge 11  #76232f  4 paths
+    2                            badge 2   #97d700  2 paths
+    Line 17                      badge 17  #c09c83  2 paths
+    Line 7                       badge 7   #ff6900  2 paths
+    Line 18                      badge 18  #d6a461  2 paths
+    14                           badge 14  #827a04  2 paths
+    Line 15                      badge 15  #bba786  2 paths
+shanghai: saved 147 KB
 guangzhou: saved in the old format, fetching again
+guangzhou: attempt 1
+guangzhou: ok, 20 lines, 353 stations, 38708 points, 4 MB downloaded
+    3                            badge 3   #eca154  6 paths
+    GF                           badge GF  #c4d600  2 paths
+    Metro Line 4                 badge 4   #00843d  2 paths
+    Subway Line 14               badge 14  #81312f  8 paths
+    13                           badge 13  #8e8c13  2 paths
+    6                            badge 6   #80225f  2 paths
+    Subway Line 2                badge 2   #00629b  2 paths
+    8                            badge 8   #008c95  2 paths
+    Subway Line 1                badge 1   #f3d03e  2 paths
+    5                            badge 5   #c5003e  2 paths
+    7                            badge 7   #97d700  2 paths
+    21                           badge 21  #201747  6 paths
+    Subway Line 18 Express       badge 18  #0047ba  8 paths
+    F2                           badge F2  #c10230  2 paths
+    22                           badge 22  #cd5228  2 paths
+    F3                           badge F3  #002f87  2 paths
+    Metro Line 11                badge 11  #fac525  2 paths
+    22                           badge 22  #d8dc1e  2 paths
+    10                           badge 10  #7389b2  2 paths
+    12                           badge 12  #435428  4 paths
+guangzhou: saved 329 KB
 shenzhen: saved in the old format, fetching again
+shenzhen: attempt 1
+shenzhen: ok, 17 lines, 393 stations, 18237 points, 2 MB downloaded
+    1                            badge 1   #00ab39  2 paths
+    3                            badge 3   #00a2e1  2 paths
+    4                            badge 4   #dc241f  2 paths
+    2                            badge 2   #db6d1c  2 paths
+    5                            badge 5   #9950b2  2 paths
+    MTR East Rail Line           badge     #53b7e8  8 paths
+    MTR Tuen Ma Line             badge     #923011  4 paths
+    11                           badge 11  #6a1d44  2 paths
+    7                            badge 7   #0035ad  2 paths
+    9                            badge 9   #846e74  2 paths
+    6                            badge 6   #3abca8  2 paths
+    10                           badge 10  #f8779e  2 paths
+    Subway Line 14               badge 14  #f2c75c  2 paths
+    12                           badge 12  #a192b2  2 paths
+    Subway Line 6 Branch         badge 6B  #428d89  2 paths
+    16                           badge 16  #1e22aa  2 paths
+    13                           badge 13  #de7c00  2 paths
+shenzhen: saved 166 KB
 chengdu: saved in the old format, fetching again
+chengdu: attempt 1
+chengdu: ok, 18 lines, 363 stations, 10325 points, 1 MB downloaded
+    Chengdu Metro Line 1         badge 1   #10069f  4 paths
+    2                            badge 2   #ff5c39  2 paths
+    Chengdu Metro Line 4         badge 4   #44af52  2 paths
+    Chengdu Metro Line 3         badge 3   #d40f7d  2 paths
+    Chengdu Metro Line 7         badge 7   #6ad1e3  2 paths
+    10                           badge 10  #003da5  2 paths
+    9                            badge 9   #ffb81c  2 paths
+    Chengdu Metro Line 6         badge 6   #b36924  2 paths
+    Chengdu Metro Line 5         badge 5   #bb29bb  2 paths
+    8                            badge 8   #88dd00  2 paths
+    17                           badge 17  #80e0a7  2 paths
+    Chengdu Metro Line 18        badge 18  #006272  6 paths
+    13                           badge 13  #c5a900  2 paths
+    Chengdu Metro Line 27        badge 27  #00a3e0  2 paths
+    19                           badge 19  #5c88db  10 paths
+                                 badge     #dc1e66  1 paths
+                                 badge     #dc701e  1 paths
+    30                           badge 30  #f63676  2 paths
+chengdu: saved 103 KB
 wuhan: saved in the old format, fetching again
+wuhan: attempt 1
+wuhan: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+wuhan: attempt 2
+wuhan: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+wuhan: attempt 3
+wuhan: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+wuhan: gave up for tonight
 nanjing: saved in the old format, fetching again
+nanjing: attempt 1
+nanjing: ok, 14 lines, 259 stations, 9054 points, 0 MB downloaded
+    10                           badge 10  #eac384  2 paths
+    2                            badge 2   #c7003f  2 paths
+    1                            badge 1   #00a2df  2 paths
+    3                            badge 3   #009651  2 paths
+    S1                           badge S1  #4bbbb4  2 paths
+    S8                           badge S8  #eca153  2 paths
+    S3                           badge S3  #ba84ac  2 paths
+    4                            badge 4   #a513c0  2 paths
+    S6                           badge S6  #b58bd7  2 paths
+    7                            badge 7   #4a7729  2 paths
+                                 badge     #ff631b  2 paths
+    5                            badge 5   #f2da51  2 paths
+    S1-S7 Exp                    badge     #74a7ac  2 paths
+    S2                           badge S2  #92282b  2 paths
+nanjing: saved 85 KB
 hangzhou: saved in the old format, fetching again
+hangzhou: attempt 1
+hangzhou: ok, 13 lines, 299 stations, 16614 points, 1 MB downloaded
+    Line 1                       badge 1   #df4661  2 paths
+    2                            badge 2   #ff7300  2 paths
+    4                            badge 4   #6bc349  2 paths
+    5                            badge 5   #0db0c8  2 paths
+    7                            badge 7   #88129e  2 paths
+    1                            badge 1   #c5003e  2 paths
+    8                            badge 8   #ac145a  2 paths
+    9                            badge 9   #be4d00  2 paths
+    6                            badge 6   #0072ce  4 paths
+    杭海城际                         badge     #0077c8  6 paths
+    10                           badge 10  #daa520  2 paths
+    3                            badge 3   #ffd700  4 paths
+    19                           badge 19  #05c3de  2 paths
+hangzhou: saved 147 KB
 osaka: already saved, skipping
 seoul: saved in the old format, fetching again
+seoul: attempt 1
+seoul: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+seoul: attempt 2
+seoul: ok, 10 lines, 498 stations, 15953 points, 6 MB downloaded
+    3                            badge 3   #ed6c00  2 paths
+    Seoul Subway Line 2          badge 2   #00a23f  6 paths
+    4                            badge 4   #009bce  6 paths
+    9                            badge 9   #a49d87  12 paths
+    8                            badge 8   #d11d70  2 paths
+    6                            badge 6   #7c4932  1 paths
+    5                            badge 5   #794698  5 paths
+    1                            badge 1   #004a85  45 paths
+    7                            badge 7   #6e7e31  4 paths
+    인천1                          badge     #b4c7e7  2 paths
+seoul: saved 154 KB
 delhi: saved in the old format, fetching again
+delhi: attempt 1
+delhi: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+delhi: attempt 2
+delhi: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+delhi: attempt 3
+delhi: ok, 12 lines, 304 stations, 8530 points, 0 MB downloaded
+    3                            badge 3   #4169e1  4 paths
+    2                            badge 2   #ffdf00  2 paths
+    1                            badge 1   #ff4040  2 paths
+    Green Line (Kirti Nagar => Ashok Park Main) badge 5   #008000  5 paths
+    6                            badge 6   #553592  2 paths
+    AEx                          badge     #ff8c00  2 paths
+    9                            badge 9   #838996  2 paths
+    RMGL                         badge     #969696  1 paths
+    7                            badge 7   #fc8eac  3 paths
+    8                            badge 8   #cc338b  4 paths
+    Aqua Line                    badge     #dc1e40  2 paths
+    Delhi–Meerut RapidX          badge     #f0631e  5 paths
+delhi: saved 89 KB
 hongkong: saved in the old format, fetching again
+hongkong: attempt 1
+hongkong: ok, 10 lines, 99 stations, 9294 points, 2 MB downloaded
+    MTR Tsuen Wan Line (Southbound) badge     #ed1d24  2 paths
+    MTR Tseung Kwan O Line       badge     #7d499d  4 paths
+    MTR Kwun Tong Line           badge     #00ab4e  2 paths
+    MTR East Rail Line           badge     #53b7e8  14 paths
+    MTR Island Line              badge     #007dc5  2 paths
+    MTR Disneyland Resort Line (Southbound) badge     #f173ac  2 paths
+    Airport Express              badge     #00888a  2 paths
+    Tung Chung Line              badge     #f7943e  3 paths
+    MTR Tuen Ma Line             badge     #923011  4 paths
+    SIL                          badge     #b6bd00  2 paths
+hongkong: saved 81 KB
 singapore: saved in the old format, fetching again
+singapore: attempt 1
+singapore: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+singapore: attempt 2
+singapore: ok, 8 lines, 184 stations, 9232 points, 0 MB downloaded
+    EWL                          badge     #009645  4 paths
+    NSL                          badge     #dc241f  2 paths
+    SKLRT                        badge     #748477  2 paths
+    CCL                          badge     #fa9e0d  2 paths
+    NEL                          badge     #9016b2  3 paths
+    DTL                          badge     #0354a6  2 paths
+    TEL                          badge     #9d5b25  2 paths
+    JRL                          badge     #1edc27  5 paths
+singapore: saved 82 KB
 mexicocity: saved in the old format, fetching again
+mexicocity: attempt 1
+mexicocity: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+mexicocity: attempt 2
+mexicocity: ok, 12 lines, 173 stations, 3701 points, 0 MB downloaded
+    2                            badge 2   #005eb8  1 paths
+    8                            badge 8   #009a44  2 paths
+    4                            badge 4   #6bbbae  2 paths
+    B                            badge B   #b1b3b3  2 paths
+    5                            badge 5   #ffd100  2 paths
+    3                            badge 3   #af9800  1 paths
+    6                            badge 6   #da291c  2 paths
+    9                            badge 9   #512f2e  2 paths
+    A                            badge A   #981d97  2 paths
+    1                            badge 1   #f04e98  2 paths
+    12                           badge 12  #b0a32a  3 paths
+    7                            badge 7   #e87722  2 paths
+mexicocity: saved 37 KB
 madrid: saved in the old format, fetching again
+madrid: attempt 1
+madrid: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+madrid: attempt 2
+madrid: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+madrid: attempt 3
+madrid: ok, 16 lines, 276 stations, 10437 points, 1 MB downloaded
+    Línea 11                     badge     #006400  2 paths
+    Línea 6                      badge L6  #939393  2 paths
+    Línea 3                      badge L3  #ffdf00  2 paths
+    Línea 10                     badge     #015396  5 paths
+    L2                           badge L2  #fb0f0c  2 paths
+    Línea 5                      badge L5  #96bf0d  2 paths
+    Línea Ramal                  badge R   #a3dc1e  2 paths
+    Línea ML-3                   badge     #ff0000  2 paths
+    Línea ML-2                   badge     #660066  2 paths
+    Línea 1                      badge L1  #67c0dd  2 paths
+    Línea 7                      badge L7  #ed7b24  2 paths
+    Línea 8                      badge L8  #eba6c9  2 paths
+    Línea 9                      badge L9  #9c3293  2 paths
+    Línea ML-1                   badge     #4682b4  2 paths
+    Línea 12. Metrosur (Dirección Loranca - Andén 2) badge     #a49a00  2 paths
+    Línea 4                      badge L4  #824100  2 paths
+madrid: saved 95 KB
 berlin: saved in the old format, fetching again
+berlin: attempt 1
+berlin: ok, 9 lines, 170 stations, 7326 points, 0 MB downloaded
+    U5                           badge U5  #7e5330  2 paths
+    U2                           badge U2  #da421e  2 paths
+    U1                           badge U1  #7dad4c  2 paths
+    U3                           badge U3  #16683d  2 paths
+    U4                           badge U4  #f0d722  2 paths
+    U7                           badge U7  #528dba  2 paths
+    U8                           badge U8  #224f86  2 paths
+    U9                           badge U9  #f3791d  2 paths
+    U6                           badge U6  #8c6dab  2 paths
+berlin: saved 66 KB
 cairo: saved in the old format, fetching again
+cairo: attempt 1
+cairo: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+cairo: attempt 2
+cairo: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+cairo: attempt 3
+cairo: ok, 3 lines, 88 stations, 1670 points, 0 MB downloaded
+    1                            badge 1   #dc2a1e  2 paths
+    2                            badge 2   #ff7000  2 paths
+    3                            badge 3   #00af23  4 paths
+cairo: saved 18 KB
 saopaulo: saved in the old format, fetching again
+saopaulo: attempt 1
+saopaulo: ok, 8 lines, 83 stations, 2520 points, 0 MB downloaded
+    5                            badge 5   #9200c3  2 paths
+    3                            badge 3   #ef3f32  1 paths
+    2                            badge 2   #008162  2 paths
+    4                            badge 4   #ffd700  1 paths
+    1                            badge 1   #1266af  2 paths
+    3                            badge 3   #d9001c  1 paths
+    4                            badge 4   #ffd500  1 paths
+    6                            badge 6   #f96815  2 paths
+saopaulo: saved 24 KB
 jreast: already saved, skipping
 tokyoprivate: already saved, skipping
 yokohama: already saved, skipping
@@ -259,7 +318,23 @@ fukuoka: already saved, skipping
 sapporo: already saved, skipping
 jrwest: already saved, skipping
 chicago: saved in the old format, fetching again
+chicago: attempt 1
+chicago: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+chicago: attempt 2
+chicago: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+chicago: attempt 3
+chicago: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+chicago: gave up for tonight
 boston: saved in the old format, fetching again
+boston: attempt 1
+boston: overpass-api.de: HTTP 502 # 502 Gateway Timeout This Overpass API server is currently at capacity. All query workers are busy and the request queue is full. ## What to do Retry your requ | overpass.private.coffee: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns | overpass.kumi.systems: unexpected answer: <?xml version="1.0" encoding="UTF-8"?> <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"> <html xmlns
+boston: attempt 2
+boston: ok, 4 lines, 122 stations, 5890 points, 0 MB downloaded
+    Blue                         badge     #003da5  2 paths
+    Orange                       badge     #ed8b00  2 paths
+    Red                          badge     #da291c  5 paths
+    Green-B                      badge     #00843d  10 paths
+boston: saved 52 KB
 washington: saved in the old format, fetching again
 philadelphia: saved in the old format, fetching again
 atlanta: saved in the old format, fetching again
@@ -445,4 +520,15 @@ brasilia: already saved, skipping
 recife: already saved, skipping
 portoalegre: already saved, skipping
 fortaleza: already saved, skipping
-finished, 8 system(s) missing, 56 left for the next night
+saopaulorail: already saved, skipping
+delhirail: already saved, skipping
+buenosairesrail: already saved, skipping
+manilarail: already saved, skipping
+riorail: already saved, skipping
+istanbulrail: already saved, skipping
+osakaprivate: already saved, skipping
+beijingrail: already saved, skipping
+shanghairail: already saved, skipping
+lametro: saved in the old format, fetching again
+london: saved in the old format, fetching again
+finished, 3 system(s) missing, 44 left for the next night
