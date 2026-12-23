@@ -1,8 +1,8 @@
 name: data
 
 # Builds the offline "data" folder: baked aircraft models (committed in assets/models) and transit
-# maps from OpenStreetMap (downloaded once, saved in assets/transit, and only re-downloaded for systems
-# that are missing). Download the artifact once and put the "data" folder next to rustymaps.exe.
+# maps from OpenStreetMap (saved in assets/transit). Every night the missing systems are tried, and 20 of
+# the saved ones are downloaded again, in turn, so each is renewed about every two weeks. Download the artifact once and put the "data" folder next to rustymaps.exe.
 on:
   # Quietly, once a night at an hour when the public Overpass servers are least busy (03:23 UTC =
   # evening on the US west coast, small hours in Europe): a few missing systems per night, until
@@ -26,7 +26,7 @@ permissions:
 jobs:
   data:
     runs-on: windows-latest
-    timeout-minutes: 240
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
 
@@ -72,6 +72,40 @@ jobs:
             Get-Content data/transit/fetch.log | Select-Object -Last 400 | Add-Content $env:GITHUB_STEP_SUMMARY
             "``````" | Add-Content $env:GITHUB_STEP_SUMMARY
           }
+
+      # The saved maps in turn, 20 a night. They are downloaded into a folder of their own: the old map
+      # stays unless a new one arrived that is not suspiciously small (the servers sometimes send only
+      # part of an answer).
+      - name: Renew some of the saved maps
+        if: ${{ !github.event.inputs.systems }}
+        shell: pwsh
+        continue-on-error: true
+        timeout-minutes: 80
+        run: |
+          $perNight = 20
+          $ids = @(Get-ChildItem assets/transit/*.tmap | ForEach-Object { $_.BaseName } | Sort-Object)
+          if ($ids.Count -eq 0) { exit 0 }
+          $nights = [int][math]::Ceiling($ids.Count / $perNight)
+          $day = [int][math]::Floor(([DateTime]::UtcNow - [DateTime]"1970-01-01").TotalDays)
+          $turn = $day % $nights
+          $tonight = @($ids | Select-Object -Skip ($turn * $perNight) -First $perNight)
+          Write-Output "Part $($turn + 1) of ${nights}: $($tonight -join ' ')"
+          Start-Process -FilePath target/release/rustymaps.exe -ArgumentList (@("--fetch-transit", "renew") + $tonight) -Wait -NoNewWindow
+          $report = foreach ($id in $tonight) {
+            $new = "renew/$id.tmap"
+            $old = "data/transit/$id.tmap"
+            if (-not (Test-Path $new)) { "renew ${id}: no answer, kept the old map"; continue }
+            $was = if (Test-Path $old) { (Get-Item $old).Length } else { 0 }
+            $is = (Get-Item $new).Length
+            if ($is -lt 0.7 * $was) { "renew ${id}: only $is bytes instead of $was, kept the old map"; continue }
+            Copy-Item $new $old -Force
+            "renew ${id}: done, $was -> $is bytes"
+          }
+          $report
+          $report | Add-Content data/transit/fetch.log
+          "``````" | Add-Content $env:GITHUB_STEP_SUMMARY
+          $report | Add-Content $env:GITHUB_STEP_SUMMARY
+          "``````" | Add-Content $env:GITHUB_STEP_SUMMARY
 
       - name: Save new maps in the repository
         id: save
